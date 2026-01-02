@@ -1,0 +1,19 @@
+{
+    "name": "gbadev",
+    "dockerComposeFile": "./docker-compose.yml",
+    "service": "main",
+    "workspaceFolder": "/workspace",
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "C_Cpp.default.includePath": [
+                    "${workspaceFolder}/**",
+                    "/opt/devkitpro/libgba/include/**"
+                ]
+            },
+            "extensions": [
+                "ms-vscode.cpptools-extension-pack"
+            ]
+        }
+    }
+}

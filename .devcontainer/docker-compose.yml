@@ -1,0 +1,9 @@
+services:
+  main:
+    image: devkitpro/devkitarm:latest
+    platform: linux/amd64
+    volumes:
+      - ../:/workspace
+    working_dir: /workspace
+    stdin_open: true
+    tty: true
